@@ -117,9 +117,38 @@ footer a:hover{color:var(--thread)}
 
 /* ============ موبايل وحركة أقل ============ */
 @media (max-width:720px){
-  .steps ol{grid-template-columns:1fr}
-  .steps ol::before{display:none}
   .top nav{gap:16px}
+  .hero{padding:90px 16px 84px}
+  .hero-sub{margin-bottom:22px}
+  .btn{padding:12px 20px;font-size:.95rem}
+
+  /* المنتجات: عمودين وكروت مضغوطة */
+  .shop{padding:44px 14px 56px}
+  .shop-head{gap:14px}
+  .shop-head p{font-size:.9rem}
+  .tabs{flex-basis:100%;flex-wrap:nowrap;overflow-x:auto;margin-inline:-14px;padding:2px 14px 6px;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:none;padding:6px 14px;font-size:.88rem}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+  .card{padding:6px;border-width:1.5px}
+  .art svg{width:84%}
+  .card h3{font-size:.88rem;line-height:1.4;margin:10px 4px 0;min-height:2.5em}
+  .price{font-size:1.1rem;margin:2px 4px 0}
+  .sizes{gap:4px;margin:8px 4px 10px}
+  .size{min-width:32px;height:28px;padding:0 4px;font-size:.75rem}
+  .card .btn{margin:auto 4px 4px;padding:9px 8px;font-size:.82rem;gap:6px;white-space:nowrap}
+  .card .btn svg{width:18px;height:18px}
+
+  /* طريقة الطلب */
+  .steps{padding:52px 18px}
+  .steps ol{grid-template-columns:1fr;gap:22px;margin-top:30px}
+  .steps ol::before{display:none}
+  .steps li{display:grid;grid-template-columns:48px 1fr;column-gap:14px;text-align:start;align-items:center}
+  .steps li .n{width:48px;height:48px;margin:0;grid-row:span 2;font-size:1.3rem}
+  .steps li p{margin:0;max-width:none}
+  .steps-cta{margin-top:34px}
+  footer{padding:22px 18px}
+  .wa-float{width:52px;height:52px;left:14px;bottom:14px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
