@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قشيب | ملابس رجالي</title>
+<meta name="description" content="قشيب qasheep — ملابس رجالي بقصّة مظبوطة. اختار قطعتك واطلب على واتساب.">
+<meta name="theme-color" content="#17284A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317284A'/%3E%3Ctext x='32' y='48' font-size='44' text-anchor='middle' fill='%23E3A72F'%3E%D9%82%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============ الألوان والخطوط ============ */
+:root{
+  --indigo:#17284A;      /* نيلي الدنيم */
+  --indigo-2:#223863;
+  --deep:#0E1A33;
+  --chalk:#E8EBEF;       /* طباشير الخيّاط */
+  --paper:#F5F6F8;
+  --thread:#E3A72F;      /* خيط أصفر */
+  --font-display:"Reem Kufi","Cairo",system-ui,sans-serif;
+  --font-body:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+  --twill:repeating-linear-gradient(115deg,rgba(255,255,255,.04) 0 2px,transparent 2px 7px);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--chalk);color:var(--indigo);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--indigo);outline-offset:3px}
+.dark :focus-visible{outline-color:var(--thread)}
+
+/* ============ الأزرار ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-thread{background:var(--thread);color:var(--deep);--wa-cut:var(--thread)}
+.btn-thread:hover{background:#F0B93F;--wa-cut:#F0B93F}
+.btn-line{border:2px dashed rgba(232,235,239,.6);color:var(--chalk)}
+.btn-line:hover{background:rgba(232,235,239,.1)}
+
+/* ============ الهيدر ============ */
+.top{position:absolute;inset:0 0 auto 0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:20px clamp(16px,4vw,48px);color:var(--chalk)}
+.logo{font-family:var(--font-display);font-size:1.5rem;font-weight:700;text-decoration:none;letter-spacing:.02em}
+.top nav{display:flex;gap:22px}
+.top nav a{text-decoration:none;font-size:.95rem;opacity:.85}
+.top nav a:hover{opacity:1;text-decoration:underline dashed var(--thread) 2px;text-underline-offset:7px}
+
+/* ============ الهيرو ============ */
+.hero{position:relative;min-height:100svh;background:var(--indigo);background-image:var(--twill);color:var(--chalk);display:grid;align-content:center;justify-items:center;text-align:center;padding:100px 20px 96px;overflow:hidden}
+.mark{width:min(94vw,860px);height:auto;display:block}
+.mark-text{
+  font-family:var(--font-display);font-weight:700;font-size:260px;
+  fill:var(--indigo-2);fill-opacity:0;
+  stroke:var(--thread);stroke-width:3;stroke-dasharray:16 11;stroke-linecap:round;
+  animation:thread-in 2.4s cubic-bezier(.3,.6,.3,1) both, fill-in .9s 2s ease forwards;
+}
+@keyframes thread-in{from{stroke-dashoffset:420;opacity:0}15%{opacity:1}to{stroke-dashoffset:0;opacity:1}}
+@keyframes fill-in{to{fill-opacity:1}}
+.hero-sub{font-size:clamp(1.05rem,2.4vw,1.35rem);max-width:34ch;margin:4px auto 30px;color:#CBD3E2}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+
+/* شريط المتر */
+.ruler{position:absolute;inset:auto 0 0 0;height:44px;direction:ltr;overflow:hidden;background-color:var(--thread);
+  background-image:
+    linear-gradient(to right,var(--deep) 2px,transparent 2px),
+    linear-gradient(to right,var(--deep) 1.5px,transparent 1.5px),
+    linear-gradient(to right,var(--deep) 1px,transparent 1px);
+  background-size:80px 22px,40px 15px,8px 8px;
+  background-repeat:repeat-x;background-position:left bottom}
+.ruler span{position:absolute;top:5px;font:600 11px/1 var(--font-body);color:var(--deep)}
+
+/* ============ المنتجات ============ */
+.shop{max-width:1200px;margin:0 auto;padding:76px clamp(16px,4vw,48px) 92px}
+.shop-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+h2{font-family:var(--font-display);font-size:clamp(2rem,5vw,3rem);line-height:1.2;font-weight:700}
+.shop-head p{margin-top:6px;opacity:.8}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{padding:8px 18px;border-radius:999px;border:2px dashed rgba(23,40,74,.45);background:transparent;color:var(--indigo);font-size:.95rem;cursor:pointer}
+.tab:hover{background:rgba(23,40,74,.07)}
+.tab[aria-pressed="true"]{background:var(--indigo);color:var(--chalk);border:2px solid var(--indigo)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px;margin-top:34px}
+.card{display:flex;flex-direction:column;background:var(--paper);border:2px dashed rgba(23,40,74,.4);border-radius:6px;padding:10px}
+.art{aspect-ratio:1/1;border-radius:3px;background:var(--tint,#dde1e8);display:grid;place-items:center}
+.art svg{width:78%;height:auto}
+.card h3{font-size:1.05rem;font-weight:600;margin:14px 6px 0}
+.price{margin:0 6px;font-family:var(--font-display);font-size:1.4rem;font-weight:700}
+.sizes{display:flex;flex-wrap:wrap;gap:6px;margin:12px 6px 16px}
+.size{min-width:42px;height:34px;padding:0 8px;border-radius:4px;border:1.5px solid rgba(23,40,74,.35);background:transparent;font-size:.85rem;color:var(--indigo);cursor:pointer}
+.size:hover{background:rgba(23,40,74,.08)}
+.size[aria-checked="true"]{background:var(--indigo);border-color:var(--indigo);color:var(--chalk)}
+.card .btn{margin:auto 6px 6px;padding:12px 18px}
+
+/* ============ طريقة الطلب ============ */
+.steps{background:var(--indigo);background-image:var(--twill);color:var(--chalk);padding:84px clamp(16px,4vw,48px)}
+.steps-in{max-width:1000px;margin:0 auto}
+.steps ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:48px;position:relative}
+.steps ol::before{content:"";position:absolute;top:28px;inset-inline:12%;border-top:2px dashed var(--thread);opacity:.7}
+.steps li{position:relative;text-align:center}
+.n{width:56px;height:56px;border-radius:50%;background:var(--indigo);border:2px solid var(--thread);color:var(--thread);display:grid;place-items:center;margin:0 auto 16px;font-family:var(--font-display);font-size:1.6rem;font-weight:700;position:relative}
+.steps h3{font-family:var(--font-display);font-size:1.25rem;font-weight:600}
+.steps li p{color:#C3CCDD;max-width:26ch;margin:6px auto 0}
+.steps-cta{text-align:center;margin-top:52px}
+
+/* ============ الفوتر وزر واتساب ============ */
+footer{background:var(--deep);color:#B9C3D6;padding:28px clamp(16px,4vw,48px);display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center;font-size:.92rem}
+footer .logo{color:var(--chalk);font-size:1.3rem}
+footer nav{display:flex;gap:20px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--thread)}
+.wa-float{position:fixed;left:18px;bottom:18px;z-index:20;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(14,26,51,.35);--wa-cut:#25D366;transition:transform .2s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:32px;height:32px}
+.wa-float:focus-visible{outline-color:var(--thread)}
+
+/* ============ موبايل وحركة أقل ============ */
+@media (max-width:720px){
+  .steps ol{grid-template-columns:1fr}
+  .steps ol::before{display:none}
+  .top nav{gap:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .mark-text{animation:none;fill-opacity:1}
+  .wa-float{transition:none}
+}
+</style>
+</head>
+
+<body>
+<!-- أيقونة واتساب (رسم خاص) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24">
+    <path d="M12 2.5a9.3 9.3 0 0 0-8 14l-1.2 4.4 4.5-1.2A9.3 9.3 0 1 0 12 2.5z" fill="currentColor"/>
+    <path d="M9 7.9c.2-.4.6-.5.9-.3l1 .6c.3.2.3.5.1.8l-.5.7c.6 1.2 1.6 2.2 2.8 2.8l.7-.5c.3-.2.6-.2.8.1l.6 1c.2.3.1.7-.3.9-1 .8-2.5.5-4-.3-1.9-1.1-3.4-2.7-3.9-4.4-.3-1 .2-1.9.8-2.4z" fill="var(--wa-cut,#25D366)"/>
+  </symbol>
+</svg>
+
+<header class="top">
+  <a class="logo" href="#top" aria-label="قشيب qasheep">qasheep</a>
+  <nav aria-label="التنقل">
+    <a href="#shop">القطع</a>
+    <a href="#how">الطلب</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero dark" id="top">
+    <h1 class="mark-wrap">
+      <svg class="mark" viewBox="0 0 800 340" role="img" aria-label="قشيب">
+        <text class="mark-text" x="400" y="235" text-anchor="middle">قشيب</text>
+      </svg>
+    </h1>
+    <p class="hero-sub">ملابس رجالي بقصّة مظبوطة، وخامة تفرق.</p>
+    <div class="hero-actions">
+      <a class="btn btn-thread" data-wa="أهلاً قشيب 👋 عايز أعرف أكتر عن القطع المتاحة." target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#wa"/></svg> اطلب على واتساب
+      </a>
+      <a class="btn btn-line" href="#shop">شوف القطع</a>
+    </div>
+    <div class="ruler" aria-hidden="true"></div>
+  </section>
+
+  <section class="shop" id="shop">
+    <div class="shop-head">
+      <div>
+        <h2>القطع</h2>
+        <p>اختار المقاس، وادوس اطلب. الرسالة بتتجهّز لك على واتساب.</p>
+      </div>
+      <div class="tabs" id="tabs" role="group" aria-label="تصفية القطع"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="steps dark" id="how">
+    <div class="steps-in">
+      <h2>الطلب بـ٣ خطوات</h2>
+      <ol>
+        <li><span class="n">١</span><h3>اختار قطعتك</h3><p>تصفّح القطع واختار المقاس المناسب.</p></li>
+        <li><span class="n">٢</span><h3>ابعت الطلب</h3><p>الزرار بيجهّز الرسالة، وإنت تدوس إرسال على واتساب.</p></li>
+        <li><span class="n">٣</span><h3>استلم طلبك</h3><p>بنأكد معاك العنوان وميعاد التوصيل.</p></li>
+      </ol>
+      <div class="steps-cta">
+        <a class="btn btn-thread" data-wa="أهلاً قشيب 👋 عندي استفسار." target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#wa"/></svg> كلّمنا على واتساب
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="dark" id="contact">
+  <a class="logo" href="#top">qasheep</a>
+  <nav aria-label="روابط">
+    <a data-wa="أهلاً قشيب 👋" target="_blank" rel="noopener">واتساب</a>
+    <a href="#" id="ig">إنستجرام</a>
+  </nav>
+  <span>© <span id="year"></span> قشيب</span>
+</footer>
+
+<a class="wa-float" data-wa="أهلاً قشيب 👋 عايز أطلب." target="_blank" rel="noopener" aria-label="كلّمنا على واتساب">
+  <svg aria-hidden="true"><use href="#wa"/></svg>
+</a>
+
+<script>
+/* ============ الإعدادات: غيّر الرقم هنا ============ */
+const CONFIG = {
+  phone: "201000000000",   // رقم واتساب بصيغة دولية بدون + (مثال مصر: 20 + الرقم بدون صفر)
+  brand: "قشيب",
+  instagram: "#"           // حط رابط الإنستجرام هنا
+};
+
+const waLink = (text) => `https://wa.me/${CONFIG.phone}?text=${encodeURIComponent(text)}`;
+
+/* ============ المنتجات (بعدين هتيجي من فاير بيز) ============ */
+const CATEGORIES = { all: "الكل", shirt: "قمصان", tee: "تيشيرتات", pants: "بناطيل", jacket: "جواكت" };
+const LETTERS = ["S", "M", "L", "XL", "XXL"];
+const WAIST = ["30", "32", "34", "36", "38"];
+
+const PRODUCTS = [
+  { id: 1, cat: "shirt",  kind: "shirt",  name: "قميص كتان رملي",     price: 650,  tone: "#C9B79C", sizes: LETTERS },
+  { id: 2, cat: "shirt",  kind: "shirt",  name: "قميص أوكسفورد أزرق", price: 580,  tone: "#7C9CC4", sizes: LETTERS },
+  { id: 3, cat: "tee",    kind: "tee",    name: "تيشيرت أوفر سايز زيتي", price: 350, tone: "#5E6B4A", sizes: LETTERS },
+  { id: 4, cat: "tee",    kind: "polo",   name: "بولو بيكيه عاجي",    price: 420,  tone: "#E9E4D6", sizes: LETTERS },
+  { id: 5, cat: "pants",  kind: "pants",  name: "بنطلون شينو بيج",    price: 720,  tone: "#B59A74", sizes: WAIST },
+  { id: 6, cat: "pants",  kind: "pants",  name: "بنطلون جينز إنديجو", price: 790,  tone: "#2B4573", sizes: WAIST },
+  { id: 7, cat: "pants",  kind: "pants",  name: "بنطلون كارجو",       price: 680,  tone: "#6D6A55", sizes: WAIST },
+  { id: 8, cat: "jacket", kind: "jacket", name: "جاكيت بومبر أخضر",   price: 1150, tone: "#3E5A4A", sizes: LETTERS }
+];
+
+/* ============ رسومات الملابس (SVG مرسوم بالكود، بدون صور) ============ */
+const INK = "rgba(14,26,51,";
+function art(kind, c) {
+  const line = `stroke="${INK}.6)" stroke-width="2" stroke-linejoin="round"`;
+  const seam = `fill="none" stroke="${INK}.45)" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round"`;
+  const lite = "rgba(255,255,255,.28)";
+  const hook = `<path d="M100 46V30a7 7 0 1 1 7 7" fill="none" stroke="${INK}.6)" stroke-width="2.4" stroke-linecap="round"/>`;
+  const dot = (x, y) => `<circle cx="${x}" cy="${y}" r="2.6" fill="${INK}.7)"/>`;
+
+  const tee = `<path d="M68 48 Q100 68 132 48 L180 74 L164 106 L146 94 L146 202 L54 202 L54 94 L36 106 L20 74 Z" fill="${c}" ${line}/>`;
+
+  const shapes = {
+    shirt: `${hook}
+      <path d="M62 52 L82 44 L100 56 L118 44 L138 52 L176 80 L162 110 L144 98 L144 204 L56 204 L56 98 L38 110 L24 80 Z" fill="${c}" ${line}/>
+      <path d="M82 44 L100 56 L92 76 L72 58 Z" fill="${lite}" ${line}/>
+      <path d="M118 44 L100 56 L108 76 L128 58 Z" fill="${lite}" ${line}/>
+      <path d="M100 76 V204" ${seam}/>
+      ${dot(100,90)}${dot(100,120)}${dot(100,150)}${dot(100,180)}
+      <path d="M114 104 h20 v20 h-20 z" ${seam}/>`,
+    tee: `${hook}${tee}
+      <path d="M76 50 Q100 70 124 50" fill="none" stroke="${INK}.55)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M60 192 H140" ${seam}/>`,
+    polo: `${hook}${tee}
+      <path d="M68 48 L100 68 L90 84 L60 58 Z" fill="${lite}" ${line}/>
+      <path d="M132 48 L100 68 L110 84 L140 58 Z" fill="${lite}" ${line}/>
+      <path d="M100 68 V112" ${seam}/>${dot(100,86)}${dot(100,102)}
+      <path d="M60 192 H140" ${seam}/>`,
+    pants: `<path d="M60 24 H140 L150 206 H108 L100 90 L92 206 H50 Z" fill="${c}" ${line}/>
+      <path d="M60 24 H140 V40 H60 Z" fill="${lite}" ${line}/>
+      ${dot(100,32)}
+      <path d="M100 40 V90" ${seam}/>
+      <path d="M64 42 q16 6 22 30" ${seam}/><path d="M136 42 q-16 6 -22 30" ${seam}/>
+      <path d="M53 194 H92" ${seam}/><path d="M108 194 H148" ${seam}/>`,
+    jacket: `${hook}
+      <path d="M62 50 L84 42 L100 52 L116 42 L138 50 L178 80 L170 150 L148 148 L148 204 L52 204 L52 148 L30 150 L22 80 Z" fill="${c}" ${line}/>
+      <path d="M84 42 L100 52 L116 42 L116 56 Q100 66 84 56 Z" fill="${lite}" ${line}/>
+      <path d="M100 52 V204" ${seam}/>
+      <rect x="97.5" y="64" width="5" height="10" rx="2" fill="${INK}.7)"/>
+      <path d="M52 190 H148" ${seam}/>
+      <path d="M31 140 L50 143" ${seam}/><path d="M169 140 L150 143" ${seam}/>
+      <path d="M68 92 h20 v20 h-20 z" ${seam}/><path d="M112 92 h20 v20 h-20 z" ${seam}/>`
+  };
+  return `<svg viewBox="0 0 200 220" aria-hidden="true">${shapes[kind]}</svg>`;
+}
+
+/* ============ العرض ============ */
+const grid = document.getElementById("grid");
+const tabs = document.getElementById("tabs");
+const fmt = (n) => n.toLocaleString("ar-EG");
+const orderMsg = (p, size) =>
+  `أهلاً ${CONFIG.brand} 👋\nعايز أطلب:\n${p.name}\nالمقاس: ${size}\nالسعر: ${p.price} جنيه`;
+
+function cardHTML(p) {
+  const def = p.sizes[Math.floor(p.sizes.length / 2)];
+  const sizes = p.sizes.map((s) =>
+    `<button type="button" class="size" role="radio" aria-checked="${s === def}" data-size="${s}">${s}</button>`
+  ).join("");
+  return `
+    <article class="card" data-id="${p.id}">
+      <div class="art" style="--tint:color-mix(in srgb, ${p.tone} 22%, #F5F6F8)">${art(p.kind, p.tone)}</div>
+      <h3>${p.name}</h3>
+      <div class="price">${fmt(p.price)} جنيه</div>
+      <div class="sizes" role="radiogroup" aria-label="المقاس">${sizes}</div>
+      <a class="btn btn-thread" href="${waLink(orderMsg(p, def))}" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#wa"/></svg> اطلب على واتساب
+      </a>
+    </article>`;
+}
+
+function render(cat) {
+  const list = cat === "all" ? PRODUCTS : PRODUCTS.filter((p) => p.cat === cat);
+  grid.innerHTML = list.map(cardHTML).join("");
+  tabs.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-pressed", t.dataset.cat === cat));
+}
+
+tabs.innerHTML = Object.entries(CATEGORIES)
+  .map(([k, v]) => `<button type="button" class="tab" data-cat="${k}" aria-pressed="false">${v}</button>`)
+  .join("");
+tabs.addEventListener("click", (e) => {
+  const t = e.target.closest(".tab");
+  if (t) render(t.dataset.cat);
+});
+
+grid.addEventListener("click", (e) => {
+  const btn = e.target.closest(".size");
+  if (!btn) return;
+  const card = btn.closest(".card");
+  const p = PRODUCTS.find((x) => x.id === Number(card.dataset.id));
+  card.querySelectorAll(".size").forEach((b) => b.setAttribute("aria-checked", b === btn));
+  card.querySelector(".btn").href = waLink(orderMsg(p, btn.dataset.size));
+});
+
+render("all");
+
+/* ============ روابط واتساب العامة + شريط المتر + السنة ============ */
+document.querySelectorAll("[data-wa]").forEach((a) => (a.href = waLink(a.dataset.wa)));
+document.getElementById("ig").href = CONFIG.instagram;
+document.getElementById("year").textContent = new Date().getFullYear();
+
+const ruler = document.querySelector(".ruler");
+for (let i = 0; i < 40; i++) {
+  const s = document.createElement("span");
+  s.textContent = i;
+  s.style.left = i * 80 + 5 + "px";
+  ruler.appendChild(s);
+}
+</script>
+</body>
+</html>
